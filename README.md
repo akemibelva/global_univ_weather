@@ -37,7 +37,7 @@ File-file ini adalah lapisan di mana komunikasi data dengan dunia luar (API) ter
 4. File Utama
 main.dart: Ini adalah titik masuk (entry point) aplikasi. File ini berisi fungsi main() yang memulai aplikasi (runApp()) dan biasanya mengatur widget awal aplikasi (kemungkinan besar HomeScreen) serta tema aplikasi secara keseluruhan.
 
-## Cara kerj aplikasi 
+## Cara kerja aplikasi 
 1. pada saat awal masuk aplikasi, nanti akan ada homescreen yang menampilkan banyak negara serta search untuk mencari negara.
 2. Ketika salah satu negara di klik, akan masuk ke halaman diaman itu adalah datascreen, menampilkan itu negara apa, cuacanya bagaimana disana, berita di negara tersebut, dana universitas apa saja yang ada disana.
 3. Lalu, untuk lebih detilnya, anda bisa klik negara yang ada di bagian atas halaman datascreen, lalu bisa pindah ke halaman detil negara tersebut, beserta cuaca dana perkiraan cuaca di negara tersebut per 3 jam nya .
